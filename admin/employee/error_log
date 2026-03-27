@@ -1,0 +1,208 @@
+[05-May-2023 08:20:51 Asia/Manila] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/jcwjhlvk/public_html/nemsuplanner/config.php on line 5
+[05-May-2023 08:20:51 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to a member function fetch_array() on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 6
+[05-May-2023 08:22:57 Asia/Manila] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/jcwjhlvk/public_html/nemsuplanner/config.php on line 5
+[05-May-2023 08:22:57 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to a member function fetch_array() on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 6
+[05-May-2023 08:23:00 Asia/Manila] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/jcwjhlvk/public_html/nemsuplanner/config.php on line 5
+[05-May-2023 08:23:00 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to a member function fetch_array() on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 6
+[05-May-2023 08:23:03 Asia/Manila] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/jcwjhlvk/public_html/nemsuplanner/config.php on line 5
+[05-May-2023 08:23:03 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to a member function fetch_array() on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 6
+[05-May-2023 08:28:18 Asia/Manila] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/jcwjhlvk/public_html/nemsuplanner/config.php on line 5
+[05-May-2023 08:28:18 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to a member function fetch_array() on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 6
+[05-May-2023 12:11:29 Asia/Manila] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/jcwjhlvk/public_html/nemsuplanner/config.php on line 5
+[05-May-2023 12:11:29 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to a member function fetch_array() on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 6
+[05-May-2023 14:48:42 Asia/Manila] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/jcwjhlvk/public_html/nemsuplanner/config.php on line 5
+[05-May-2023 14:48:42 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to a member function fetch_array() on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 6
+[05-May-2023 15:04:24 Asia/Manila] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/jcwjhlvk/public_html/nemsuplanner/config.php on line 5
+[05-May-2023 15:04:24 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to a member function fetch_array() on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 6
+[05-May-2023 15:05:08 Asia/Manila] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/jcwjhlvk/public_html/nemsuplanner/config.php on line 5
+[05-May-2023 15:05:08 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to a member function fetch_array() on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 6
+[05-May-2023 15:10:13 Asia/Manila] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/jcwjhlvk/public_html/nemsuplanner/config.php on line 5
+[05-May-2023 15:10:13 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to a member function fetch_array() on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 6
+[05-May-2023 15:10:33 Asia/Manila] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/jcwjhlvk/public_html/nemsuplanner/config.php on line 5
+[05-May-2023 15:10:33 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to a member function fetch_array() on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 6
+[05-May-2023 15:19:44 Asia/Manila] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/jcwjhlvk/public_html/nemsuplanner/config.php on line 5
+[05-May-2023 15:19:44 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to a member function fetch_array() on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 6
+[05-May-2023 15:19:58 Asia/Manila] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/jcwjhlvk/public_html/nemsuplanner/config.php on line 5
+[05-May-2023 15:19:58 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to a member function fetch_array() on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 6
+[05-May-2023 15:26:43 Asia/Manila] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/jcwjhlvk/public_html/nemsuplanner/config.php on line 5
+[05-May-2023 15:26:43 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to a member function fetch_array() on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 6
+[05-May-2023 15:29:58 Asia/Manila] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/jcwjhlvk/public_html/nemsuplanner/config.php on line 5
+[05-May-2023 15:29:58 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to a member function fetch_array() on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 6
+[05-May-2023 15:30:17 Asia/Manila] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/jcwjhlvk/public_html/nemsuplanner/config.php on line 5
+[05-May-2023 15:30:17 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to a member function fetch_array() on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 6
+[05-May-2023 15:35:59 Asia/Manila] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/jcwjhlvk/public_html/nemsuplanner/config.php on line 5
+[05-May-2023 15:35:59 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to a member function fetch_array() on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 6
+[05-May-2023 20:52:47 Asia/Manila] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/jcwjhlvk/public_html/nemsuplanner/config.php on line 5
+[05-May-2023 20:52:47 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to a member function fetch_array() on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 6
+[06-May-2023 10:13:36 Asia/Manila] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/jcwjhlvk/public_html/nemsuplanner/config.php on line 5
+[06-May-2023 10:13:36 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to a member function fetch_array() on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 6
+[06-May-2023 10:14:33 Asia/Manila] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/jcwjhlvk/public_html/nemsuplanner/config.php on line 5
+[06-May-2023 10:14:33 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to a member function fetch_array() on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 6
+[06-May-2023 10:21:49 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to a member function fetch_array() on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 5
+[06-May-2023 10:28:00 Asia/Manila] PHP Warning:  Attempt to read property "num_rows" on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 6
+[06-May-2023 10:28:00 Asia/Manila] PHP Warning:  Undefined variable $avatar in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 23
+[06-May-2023 10:28:00 Asia/Manila] PHP Warning:  Undefined variable $uname in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 29
+[06-May-2023 10:28:00 Asia/Manila] PHP Warning:  Undefined variable $gender in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 31
+[06-May-2023 10:28:00 Asia/Manila] PHP Warning:  Undefined variable $email in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 33
+[06-May-2023 10:28:00 Asia/Manila] PHP Warning:  Undefined variable $office in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 35
+[06-May-2023 10:28:00 Asia/Manila] PHP Warning:  Undefined variable $status in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 38
+[06-May-2023 10:30:45 Asia/Manila] PHP Warning:  Attempt to read property "num_rows" on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 6
+[06-May-2023 10:30:45 Asia/Manila] PHP Warning:  Undefined variable $avatar in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 23
+[06-May-2023 10:30:45 Asia/Manila] PHP Warning:  Undefined variable $gender in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 31
+[06-May-2023 10:30:45 Asia/Manila] PHP Warning:  Undefined variable $email in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 33
+[06-May-2023 10:30:45 Asia/Manila] PHP Warning:  Undefined variable $office in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 35
+[06-May-2023 10:30:45 Asia/Manila] PHP Warning:  Undefined variable $status in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 38
+[06-May-2023 10:35:24 Asia/Manila] PHP Warning:  Attempt to read property "num_rows" on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 6
+[06-May-2023 10:35:24 Asia/Manila] PHP Warning:  Undefined variable $avatar in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 23
+[06-May-2023 10:35:24 Asia/Manila] PHP Warning:  Trying to access array offset on value of type bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 29
+[06-May-2023 10:35:24 Asia/Manila] PHP Warning:  Undefined variable $gender in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 31
+[06-May-2023 10:35:24 Asia/Manila] PHP Warning:  Undefined variable $email in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 33
+[06-May-2023 10:35:24 Asia/Manila] PHP Warning:  Undefined variable $office in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 35
+[06-May-2023 10:35:24 Asia/Manila] PHP Warning:  Undefined variable $status in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 38
+[06-May-2023 10:44:53 Asia/Manila] PHP Warning:  Attempt to read property "num_rows" on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 6
+[06-May-2023 10:44:53 Asia/Manila] PHP Warning:  Undefined variable $avatar in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 23
+[06-May-2023 10:44:53 Asia/Manila] PHP Warning:  Trying to access array offset on value of type bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 29
+[06-May-2023 10:44:53 Asia/Manila] PHP Warning:  Undefined variable $gender in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 31
+[06-May-2023 10:44:53 Asia/Manila] PHP Warning:  Undefined variable $email in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 33
+[06-May-2023 10:44:53 Asia/Manila] PHP Warning:  Undefined variable $office in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 35
+[06-May-2023 10:44:53 Asia/Manila] PHP Warning:  Undefined variable $status in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 38
+[06-May-2023 10:44:59 Asia/Manila] PHP Warning:  Attempt to read property "num_rows" on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 6
+[06-May-2023 10:44:59 Asia/Manila] PHP Warning:  Undefined variable $avatar in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 23
+[06-May-2023 10:44:59 Asia/Manila] PHP Warning:  Trying to access array offset on value of type bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 29
+[06-May-2023 10:44:59 Asia/Manila] PHP Warning:  Undefined variable $gender in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 31
+[06-May-2023 10:44:59 Asia/Manila] PHP Warning:  Undefined variable $email in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 33
+[06-May-2023 10:44:59 Asia/Manila] PHP Warning:  Undefined variable $office in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 35
+[06-May-2023 10:44:59 Asia/Manila] PHP Warning:  Undefined variable $status in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 38
+[06-May-2023 10:45:05 Asia/Manila] PHP Warning:  Attempt to read property "num_rows" on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 6
+[06-May-2023 10:45:05 Asia/Manila] PHP Warning:  Undefined variable $avatar in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 23
+[06-May-2023 10:45:05 Asia/Manila] PHP Warning:  Trying to access array offset on value of type bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 29
+[06-May-2023 10:45:05 Asia/Manila] PHP Warning:  Undefined variable $gender in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 31
+[06-May-2023 10:45:05 Asia/Manila] PHP Warning:  Undefined variable $email in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 33
+[06-May-2023 10:45:05 Asia/Manila] PHP Warning:  Undefined variable $office in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 35
+[06-May-2023 10:45:05 Asia/Manila] PHP Warning:  Undefined variable $status in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 38
+[06-May-2023 10:46:08 Asia/Manila] PHP Warning:  Attempt to read property "num_rows" on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 6
+[06-May-2023 10:46:08 Asia/Manila] PHP Warning:  Undefined variable $avatar in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 23
+[06-May-2023 10:46:08 Asia/Manila] PHP Warning:  Trying to access array offset on value of type bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 29
+[06-May-2023 10:46:08 Asia/Manila] PHP Warning:  Undefined variable $gender in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 31
+[06-May-2023 10:46:08 Asia/Manila] PHP Warning:  Undefined variable $email in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 33
+[06-May-2023 10:46:08 Asia/Manila] PHP Warning:  Undefined variable $office in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 35
+[06-May-2023 10:46:08 Asia/Manila] PHP Warning:  Undefined variable $status in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 38
+[06-May-2023 10:48:20 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to a member function fetch_array() on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 5
+[06-May-2023 10:51:36 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to a member function fetch_array() on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 5
+[06-May-2023 10:51:58 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to a member function fetch_array() on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 5
+[06-May-2023 10:53:01 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to a member function fetch_array() on bool in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/view_details.php on line 5
+[06-May-2023 11:31:31 UTC] PHP Warning:  Undefined variable $_settings in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/index.php on line 1
+[06-May-2023 11:31:31 UTC] PHP Fatal error:  Uncaught Error: Call to a member function userdata() on null in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/index.php:1
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/index.php on line 1
+[06-May-2023 11:31:57 UTC] PHP Warning:  Undefined variable $conn in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/profile.php on line 2
+[06-May-2023 11:31:57 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/profile.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/profile.php on line 2
+[06-May-2023 12:13:42 UTC] PHP Warning:  Undefined variable $conn in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/profile.php on line 2
+[06-May-2023 12:13:42 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/profile.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/profile.php on line 2
+[06-May-2023 12:13:56 UTC] PHP Warning:  Undefined variable $conn in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/profile.php on line 2
+[06-May-2023 12:13:56 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/profile.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/profile.php on line 2
+[06-May-2023 12:16:31 UTC] PHP Warning:  Undefined variable $conn in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/profile.php on line 2
+[06-May-2023 12:16:31 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/profile.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/profile.php on line 2
+[06-May-2023 12:18:27 UTC] PHP Warning:  Undefined variable $_settings in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/index.php on line 1
+[06-May-2023 12:18:27 UTC] PHP Fatal error:  Uncaught Error: Call to a member function userdata() on null in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/index.php:1
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/index.php on line 1
+[06-May-2023 12:18:52 UTC] PHP Warning:  Undefined variable $_settings in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/index.php on line 1
+[06-May-2023 12:18:52 UTC] PHP Fatal error:  Uncaught Error: Call to a member function userdata() on null in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/index.php:1
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/admin/employee/index.php on line 1
+[16-Dec-2023 19:07:18 Asia/Manila] PHP Notice:  Undefined variable: avatar in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/employee/view_details.php on line 24
+[16-Dec-2023 19:07:18 Asia/Manila] PHP Notice:  Undefined variable: fullname in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/employee/view_details.php on line 30
+[16-Dec-2023 19:07:18 Asia/Manila] PHP Notice:  Undefined variable: gender in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/employee/view_details.php on line 32
+[16-Dec-2023 19:07:18 Asia/Manila] PHP Notice:  Undefined variable: email in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/employee/view_details.php on line 34
+[16-Dec-2023 19:07:18 Asia/Manila] PHP Notice:  Undefined variable: status in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/employee/view_details.php on line 37

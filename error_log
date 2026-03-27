@@ -1,0 +1,51 @@
+[18-Apr-2023 09:39:44 Asia/Manila] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/jcwjhlvk/public_html/nemsuplanner/classes/DBConnection.php on line 18
+[18-Apr-2023 09:39:44 Asia/Manila] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/jcwjhlvk/public_html/nemsuplanner/classes/SystemSettings.php:18
+Stack trace:
+#0 /home/jcwjhlvk/public_html/nemsuplanner/classes/SystemSettings.php(18): mysqli->query('SELECT * FROM s...')
+#1 /home/jcwjhlvk/public_html/nemsuplanner/classes/SystemSettings.php(258): SystemSettings->load_system_info()
+#2 /home/jcwjhlvk/public_html/nemsuplanner/config.php(9): require_once('/home/jcwjhlvk/...')
+#3 /home/jcwjhlvk/public_html/nemsuplanner/index.php(1): require_once('/home/jcwjhlvk/...')
+#4 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/classes/SystemSettings.php on line 18
+[18-Apr-2023 09:41:51 Asia/Manila] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/jcwjhlvk/public_html/nemsuplanner/classes/DBConnection.php on line 18
+[18-Apr-2023 09:41:51 Asia/Manila] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/jcwjhlvk/public_html/nemsuplanner/classes/SystemSettings.php:18
+Stack trace:
+#0 /home/jcwjhlvk/public_html/nemsuplanner/classes/SystemSettings.php(18): mysqli->query('SELECT * FROM s...')
+#1 /home/jcwjhlvk/public_html/nemsuplanner/classes/SystemSettings.php(258): SystemSettings->load_system_info()
+#2 /home/jcwjhlvk/public_html/nemsuplanner/config.php(9): require_once('/home/jcwjhlvk/...')
+#3 /home/jcwjhlvk/public_html/nemsuplanner/index.php(1): require_once('/home/jcwjhlvk/...')
+#4 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/classes/SystemSettings.php on line 18
+[18-Apr-2023 09:42:04 Asia/Manila] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/jcwjhlvk/public_html/nemsuplanner/classes/DBConnection.php on line 18
+[18-Apr-2023 09:42:04 Asia/Manila] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/jcwjhlvk/public_html/nemsuplanner/classes/SystemSettings.php:18
+Stack trace:
+#0 /home/jcwjhlvk/public_html/nemsuplanner/classes/SystemSettings.php(18): mysqli->query('SELECT * FROM s...')
+#1 /home/jcwjhlvk/public_html/nemsuplanner/classes/SystemSettings.php(258): SystemSettings->load_system_info()
+#2 /home/jcwjhlvk/public_html/nemsuplanner/config.php(9): require_once('/home/jcwjhlvk/...')
+#3 /home/jcwjhlvk/public_html/nemsuplanner/index.php(1): require_once('/home/jcwjhlvk/...')
+#4 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/classes/SystemSettings.php on line 18
+[18-Apr-2023 09:42:08 Asia/Manila] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/jcwjhlvk/public_html/nemsuplanner/classes/DBConnection.php on line 18
+[18-Apr-2023 09:42:08 Asia/Manila] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/jcwjhlvk/public_html/nemsuplanner/classes/SystemSettings.php:18
+Stack trace:
+#0 /home/jcwjhlvk/public_html/nemsuplanner/classes/SystemSettings.php(18): mysqli->query('SELECT * FROM s...')
+#1 /home/jcwjhlvk/public_html/nemsuplanner/classes/SystemSettings.php(258): SystemSettings->load_system_info()
+#2 /home/jcwjhlvk/public_html/nemsuplanner/config.php(9): require_once('/home/jcwjhlvk/...')
+#3 /home/jcwjhlvk/public_html/nemsuplanner/index.php(1): require_once('/home/jcwjhlvk/...')
+#4 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/classes/SystemSettings.php on line 18
+[02-May-2023 15:13:16 UTC] PHP Warning:  require_once(../config.php): Failed to open stream: No such file or directory in /home/jcwjhlvk/public_html/nemsuplanner/register.php on line 1
+[02-May-2023 15:13:16 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/jcwjhlvk/public_html/nemsuplanner/register.php:1
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/register.php on line 1
+[02-May-2023 15:13:26 UTC] PHP Warning:  require_once(../config.php): Failed to open stream: No such file or directory in /home/jcwjhlvk/public_html/nemsuplanner/register.php on line 1
+[02-May-2023 15:13:26 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/jcwjhlvk/public_html/nemsuplanner/register.php:1
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/register.php on line 1
+[02-May-2023 15:13:29 UTC] PHP Warning:  require_once(../config.php): Failed to open stream: No such file or directory in /home/jcwjhlvk/public_html/nemsuplanner/register.php on line 1
+[02-May-2023 15:13:29 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/jcwjhlvk/public_html/nemsuplanner/register.php:1
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/register.php on line 1

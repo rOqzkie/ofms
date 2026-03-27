@@ -1,0 +1,149 @@
+[02-May-2023 19:48:19 Asia/Manila] PHP Warning:  Undefined variable $qry in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 27
+[02-May-2023 19:48:19 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to a member function fetch_array() on null in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php:27
+Stack trace:
+#0 /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php(115): Login->login()
+#1 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 27
+[02-May-2023 19:51:07 Asia/Manila] PHP Warning:  Undefined variable $qry in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 27
+[02-May-2023 19:51:07 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to a member function fetch_array() on null in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php:27
+Stack trace:
+#0 /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php(115): Login->login()
+#1 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 27
+[02-May-2023 19:51:21 Asia/Manila] PHP Warning:  Undefined variable $qry in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 27
+[02-May-2023 19:51:21 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to a member function fetch_array() on null in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php:27
+Stack trace:
+#0 /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php(115): Login->login()
+#1 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 27
+[05-May-2023 07:29:23 Asia/Manila] PHP Warning:  Attempt to read property "num_rows" on bool in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 53
+[06-May-2023 14:40:51 Asia/Manila] PHP Warning:  Attempt to read property "num_rows" on bool in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 275
+[06-May-2023 14:46:22 Asia/Manila] PHP Warning:  Undefined variable $particpants in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 230
+[06-May-2023 14:46:22 Asia/Manila] PHP Warning:  Attempt to read property "num_rows" on bool in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 230
+[06-May-2023 14:47:24 Asia/Manila] PHP Warning:  Undefined variable $particpants in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 230
+[06-May-2023 14:47:24 Asia/Manila] PHP Warning:  Attempt to read property "num_rows" on bool in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 230
+[06-May-2023 14:51:20 Asia/Manila] PHP Warning:  Undefined variable $particpants in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 232
+[06-May-2023 14:51:20 Asia/Manila] PHP Warning:  Attempt to read property "num_rows" on bool in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 232
+[06-May-2023 15:10:31 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:10:34 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:10:40 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:11:02 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:11:12 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:11:15 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:11:39 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:11:56 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:14:06 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:14:08 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:14:11 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:14:12 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:14:12 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:14:12 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:14:13 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:14:13 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:14:13 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:20:09 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:20:12 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:20:13 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:20:16 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:20:19 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:20:20 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:21:03 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:21:08 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:21:29 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:21:30 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:21:31 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:24:47 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:24:49 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:24:51 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:24:51 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:24:52 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:24:53 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:25:22 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:25:26 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:25:27 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:25:27 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:25:28 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:25:29 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:25:30 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:25:43 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:25:44 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:26:23 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:26:54 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:26:55 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 15:28:00 Asia/Manila] PHP Warning:  Undefined array key "status" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Login.php on line 44
+[06-May-2023 16:30:15 Asia/Manila] PHP Warning:  Undefined variable $particpants_id in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 238
+[06-May-2023 16:45:18 Asia/Manila] PHP Warning:  Undefined variable $l_id in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 238
+[06-May-2023 16:45:18 Asia/Manila] PHP Warning:  Undefined variable $l_id in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 240
+[06-May-2023 16:46:57 Asia/Manila] PHP Warning:  Undefined variable $l_id in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 238
+[06-May-2023 16:46:57 Asia/Manila] PHP Warning:  Undefined variable $l_id in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 240
+[06-May-2023 16:51:32 Asia/Manila] PHP Warning:  Undefined variable $l_id in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 238
+[06-May-2023 16:51:32 Asia/Manila] PHP Warning:  Undefined variable $l_id in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 240
+[06-May-2023 16:52:28 Asia/Manila] PHP Warning:  Undefined variable $l_id in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 238
+[06-May-2023 16:52:28 Asia/Manila] PHP Warning:  Undefined variable $l_id in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 240
+[06-May-2023 16:59:23 Asia/Manila] PHP Warning:  Undefined variable $l_id in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 238
+[06-May-2023 16:59:23 Asia/Manila] PHP Warning:  Undefined variable $l_id in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 240
+[06-May-2023 17:13:21 Asia/Manila] PHP Warning:  Undefined variable $l_id in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 238
+[06-May-2023 17:13:21 Asia/Manila] PHP Warning:  Undefined variable $l_id in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 240
+[06-May-2023 10:44:05 UTC] PHP Parse error:  syntax error, unexpected token "if", expecting "function" or "const" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 306
+[06-May-2023 18:55:33 Asia/Manila] PHP Warning:  Undefined variable $resp in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 299
+[06-May-2023 18:55:33 Asia/Manila] PHP Warning:  Trying to access array offset on value of type null in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 299
+[06-May-2023 18:55:33 Asia/Manila] PHP Warning:  Undefined variable $resp in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 301
+[06-May-2023 18:56:38 Asia/Manila] PHP Warning:  Undefined variable $resp in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 299
+[06-May-2023 18:56:38 Asia/Manila] PHP Warning:  Trying to access array offset on value of type null in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 299
+[06-May-2023 18:56:38 Asia/Manila] PHP Warning:  Undefined variable $resp in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 301
+[06-May-2023 18:59:11 Asia/Manila] PHP Warning:  Undefined variable $resp in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 299
+[06-May-2023 18:59:11 Asia/Manila] PHP Warning:  Trying to access array offset on value of type null in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 299
+[06-May-2023 18:59:11 Asia/Manila] PHP Warning:  Undefined variable $resp in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 301
+[06-May-2023 19:01:18 Asia/Manila] PHP Warning:  Undefined variable $resp in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 299
+[06-May-2023 19:01:18 Asia/Manila] PHP Warning:  Trying to access array offset on value of type null in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 299
+[06-May-2023 19:01:18 Asia/Manila] PHP Warning:  Undefined variable $resp in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 301
+[17-May-2023 16:22:23 Asia/Manila] PHP Warning:  Undefined array key "participants_id" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 237
+[21-May-2023 18:54:32 Asia/Manila] PHP Warning:  move_uploaded_file(attachment/List.docx): Failed to open stream: No such file or directory in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 289
+[21-May-2023 18:54:32 Asia/Manila] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpdc23Zd' to 'attachment/List.docx' in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 289
+[21-May-2023 19:05:00 Asia/Manila] PHP Warning:  move_uploaded_file(attachment/List.docx): Failed to open stream: No such file or directory in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 302
+[21-May-2023 19:05:00 Asia/Manila] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpQfkkBR' to 'attachment/List.docx' in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 302
+[21-May-2023 19:07:10 Asia/Manila] PHP Fatal error:  Uncaught TypeError: basename(): Argument #1 ($path) must be of type string, array given in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php:300
+Stack trace:
+#0 /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php(300): basename(Array)
+#1 /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php(666): Master->save_schedule()
+#2 {main}
+  thrown in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 300
+[21-May-2023 19:10:14 Asia/Manila] PHP Warning:  Undefined array key "attachment" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 300
+[21-May-2023 19:10:14 Asia/Manila] PHP Warning:  move_uploaded_file(attachment/): Failed to open stream: Is a directory in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 302
+[21-May-2023 19:10:14 Asia/Manila] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpjSRIdY' to 'attachment/' in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 302
+[21-May-2023 19:12:30 Asia/Manila] PHP Warning:  Undefined array key "attachment" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 300
+[21-May-2023 19:12:30 Asia/Manila] PHP Warning:  move_uploaded_file(attachment/): Failed to open stream: Is a directory in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 302
+[21-May-2023 19:12:30 Asia/Manila] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpBhGT81' to 'attachment/' in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 302
+[21-May-2023 19:14:37 Asia/Manila] PHP Warning:  Undefined array key "title" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 300
+[21-May-2023 19:14:37 Asia/Manila] PHP Warning:  move_uploaded_file(attachment/): Failed to open stream: Is a directory in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 302
+[21-May-2023 19:14:37 Asia/Manila] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpb4zaoy' to 'attachment/' in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 302
+[21-May-2023 19:16:11 Asia/Manila] PHP Warning:  move_uploaded_file(attachment/List.docx): Failed to open stream: No such file or directory in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 302
+[21-May-2023 19:16:11 Asia/Manila] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpW1RQFx' to 'attachment/List.docx' in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 302
+[21-May-2023 19:52:28 Asia/Manila] PHP Warning:  Undefined array key "attachment" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 271
+[21-May-2023 19:52:28 Asia/Manila] PHP Warning:  Undefined variable $name in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 273
+[21-May-2023 19:52:28 Asia/Manila] PHP Warning:  move_uploaded_file(attachment/): Failed to open stream: Is a directory in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 273
+[21-May-2023 19:52:28 Asia/Manila] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpK0N8la' to 'attachment/' in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 273
+[21-May-2023 19:56:26 Asia/Manila] PHP Warning:  Undefined array key "file" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 271
+[21-May-2023 19:56:26 Asia/Manila] PHP Warning:  move_uploaded_file(attachment/): Failed to open stream: Is a directory in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 273
+[21-May-2023 19:56:26 Asia/Manila] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpy6lcXV' to 'attachment/' in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 273
+[21-May-2023 19:59:39 Asia/Manila] PHP Warning:  Undefined array key "file" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 271
+[21-May-2023 19:59:39 Asia/Manila] PHP Warning:  move_uploaded_file(attachment/): Failed to open stream: Is a directory in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 273
+[21-May-2023 19:59:39 Asia/Manila] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpabsK06' to 'attachment/' in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 273
+[21-May-2023 20:04:23 Asia/Manila] PHP Warning:  Undefined array key "attachment" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 270
+[21-May-2023 20:06:54 Asia/Manila] PHP Warning:  Undefined array key "filename" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 271
+[21-May-2023 20:06:54 Asia/Manila] PHP Warning:  Undefined variable $file in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 273
+[21-May-2023 20:06:54 Asia/Manila] PHP Warning:  move_uploaded_file(attachment/): Failed to open stream: Is a directory in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 273
+[21-May-2023 20:06:54 Asia/Manila] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/php6TupJj' to 'attachment/' in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 273
+[21-May-2023 20:11:19 Asia/Manila] PHP Warning:  Undefined array key "filename" in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 271
+[21-May-2023 20:11:19 Asia/Manila] PHP Warning:  move_uploaded_file(attachment/): Failed to open stream: Is a directory in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 273
+[21-May-2023 20:11:19 Asia/Manila] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpCN9Y0W' to 'attachment/' in /home/jcwjhlvk/public_html/nemsuplanner/classes/Master.php on line 273
+[16-Dec-2023 16:02:34 Asia/Manila] PHP Notice:  Trying to get property 'num_rows' of non-object in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/classes/Master.php on line 424
+[16-Dec-2023 17:30:20 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to undefined method SystemSettings::index() in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/classes/Master.php:591
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/classes/Master.php on line 591
+[16-Dec-2023 17:33:27 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to undefined method SystemSettings::index() in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/classes/Master.php:591
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/classes/Master.php on line 591
+[16-Dec-2023 17:38:46 Asia/Manila] PHP Notice:  Trying to get property 'num_rows' of non-object in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/classes/Master.php on line 53

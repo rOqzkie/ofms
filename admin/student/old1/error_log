@@ -1,0 +1,60 @@
+[16-Dec-2023 07:48:01 UTC] PHP Notice:  Undefined variable: conn in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php on line 2
+[16-Dec-2023 07:48:01 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php on line 2
+[16-Dec-2023 07:48:09 UTC] PHP Notice:  Undefined variable: conn in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php on line 2
+[16-Dec-2023 07:48:09 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php on line 2
+[16-Dec-2023 07:48:10 UTC] PHP Notice:  Undefined variable: conn in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php on line 2
+[16-Dec-2023 07:48:10 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php on line 2
+[16-Dec-2023 07:48:48 UTC] PHP Notice:  Undefined variable: conn in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php on line 2
+[16-Dec-2023 07:48:48 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php on line 2
+[16-Dec-2023 07:48:52 UTC] PHP Notice:  Undefined variable: conn in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php on line 2
+[16-Dec-2023 07:48:52 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php on line 2
+[16-Dec-2023 07:52:18 UTC] PHP Notice:  Undefined variable: conn in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php on line 2
+[16-Dec-2023 07:52:18 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php on line 2
+[16-Dec-2023 07:52:25 UTC] PHP Notice:  Undefined variable: conn in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php on line 2
+[16-Dec-2023 07:52:25 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php on line 2
+[16-Dec-2023 07:56:19 UTC] PHP Notice:  Undefined variable: _settings in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php on line 7
+[16-Dec-2023 07:56:19 UTC] PHP Fatal error:  Uncaught Error: Call to a member function chk_flashdata() on null in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php on line 7
+[16-Dec-2023 07:56:23 UTC] PHP Notice:  Undefined variable: _settings in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php on line 7
+[16-Dec-2023 07:56:23 UTC] PHP Fatal error:  Uncaught Error: Call to a member function chk_flashdata() on null in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php on line 7
+[16-Dec-2023 07:57:18 UTC] PHP Notice:  Undefined variable: _settings in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php on line 9
+[16-Dec-2023 07:57:18 UTC] PHP Fatal error:  Uncaught Error: Call to a member function flashdata() on null in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php on line 9
+[16-Dec-2023 07:57:28 UTC] PHP Notice:  Undefined variable: _settings in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php on line 9
+[16-Dec-2023 07:57:28 UTC] PHP Fatal error:  Uncaught Error: Call to a member function flashdata() on null in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php on line 9
+[16-Dec-2023 07:58:31 UTC] PHP Notice:  Undefined variable: conn in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php on line 2
+[16-Dec-2023 07:58:31 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/student/index.php on line 2

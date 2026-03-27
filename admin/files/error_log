@@ -1,0 +1,54 @@
+[16-Dec-2023 18:21:36 Asia/Manila] PHP Recoverable fatal error:  Object of class mysqli_result could not be converted to string in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/manage_file.php on line 33
+[16-Dec-2023 18:22:51 Asia/Manila] PHP Recoverable fatal error:  Object of class mysqli_result could not be converted to string in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/manage_file.php on line 33
+[16-Dec-2023 18:23:54 Asia/Manila] PHP Recoverable fatal error:  Object of class mysqli_result could not be converted to string in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/manage_file.php on line 33
+[16-Dec-2023 18:27:03 Asia/Manila] PHP Recoverable fatal error:  Object of class mysqli_result could not be converted to string in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/manage_file.php on line 33
+[16-Dec-2023 18:29:14 Asia/Manila] PHP Recoverable fatal error:  Object of class mysqli_result could not be converted to string in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/manage_file.php on line 33
+[16-Dec-2023 18:29:35 Asia/Manila] PHP Recoverable fatal error:  Object of class mysqli_result could not be converted to string in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/manage_file.php on line 33
+[16-Dec-2023 18:30:46 Asia/Manila] PHP Recoverable fatal error:  Object of class mysqli_result could not be converted to string in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/manage_file.php on line 33
+[16-Dec-2023 18:33:30 Asia/Manila] PHP Recoverable fatal error:  Object of class mysqli_result could not be converted to string in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/manage_file.php on line 33
+[16-Dec-2023 18:36:34 Asia/Manila] PHP Recoverable fatal error:  Object of class mysqli_result could not be converted to string in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/manage_file.php on line 33
+[16-Dec-2023 18:36:39 Asia/Manila] PHP Recoverable fatal error:  Object of class mysqli_result could not be converted to string in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/manage_file.php on line 33
+[16-Dec-2023 18:41:08 Asia/Manila] PHP Recoverable fatal error:  Object of class mysqli_result could not be converted to string in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/manage_file.php on line 33
+[16-Dec-2023 18:43:08 Asia/Manila] PHP Recoverable fatal error:  Object of class mysqli_result could not be converted to string in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/manage_file.php on line 34
+[16-Dec-2023 18:43:50 Asia/Manila] PHP Recoverable fatal error:  Object of class mysqli_result could not be converted to string in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/manage_file.php on line 34
+[16-Dec-2023 18:47:14 Asia/Manila] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_result::mysqli_fetch_assoc() in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/manage_file.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/manage_file.php on line 25
+[16-Dec-2023 18:49:05 Asia/Manila] PHP Recoverable fatal error:  Object of class mysqli_result could not be converted to string in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/manage_file.php on line 34
+[16-Dec-2023 18:51:44 Asia/Manila] PHP Notice:  Undefined variable: status in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/view_file.php on line 26
+[16-Dec-2023 18:52:01 Asia/Manila] PHP Recoverable fatal error:  Object of class mysqli_result could not be converted to string in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/manage_file.php on line 34
+[16-Dec-2023 18:58:48 Asia/Manila] PHP Recoverable fatal error:  Object of class mysqli_result could not be converted to string in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/manage_file.php on line 34
+[16-Dec-2023 19:01:51 Asia/Manila] PHP Recoverable fatal error:  Object of class mysqli_result could not be converted to string in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/manage_file.php on line 34
+[16-Dec-2023 19:04:36 Asia/Manila] PHP Recoverable fatal error:  Object of class mysqli_result could not be converted to string in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/manage_file.php on line 34
+[16-Dec-2023 23:41:00 Asia/Manila] PHP Recoverable fatal error:  Object of class mysqli_result could not be converted to string in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/manage_file.php on line 34
+[16-Dec-2023 23:52:21 Asia/Manila] PHP Recoverable fatal error:  Object of class mysqli_result could not be converted to string in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/manage_file.php on line 33
+[16-Dec-2023 23:57:20 Asia/Manila] PHP Recoverable fatal error:  Object of class mysqli_result could not be converted to string in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/manage_file.php on line 34
+[17-Dec-2023 00:15:51 Asia/Manila] PHP Notice:  Undefined variable: status in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/view_file.php on line 26
+[17-Dec-2023 00:19:25 Asia/Manila] PHP Notice:  Undefined variable: row in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/view_file.php on line 22
+[17-Dec-2023 00:19:25 Asia/Manila] PHP Notice:  Undefined variable: row in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/view_file.php on line 24
+[17-Dec-2023 00:19:25 Asia/Manila] PHP Notice:  Undefined variable: row in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/view_file.php on line 26
+[17-Dec-2023 00:19:25 Asia/Manila] PHP Notice:  Undefined variable: row in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/view_file.php on line 28
+[17-Dec-2023 00:19:25 Asia/Manila] PHP Notice:  Undefined variable: status in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/view_file.php on line 36
+[17-Dec-2023 00:20:46 Asia/Manila] PHP Notice:  Undefined variable: row in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/view_file.php on line 22
+[17-Dec-2023 00:20:46 Asia/Manila] PHP Notice:  Undefined variable: row in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/view_file.php on line 24
+[17-Dec-2023 00:20:46 Asia/Manila] PHP Notice:  Undefined variable: row in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/view_file.php on line 26
+[17-Dec-2023 00:20:46 Asia/Manila] PHP Notice:  Undefined variable: row in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/view_file.php on line 28
+[17-Dec-2023 00:20:46 Asia/Manila] PHP Notice:  Undefined variable: status in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/view_file.php on line 36
+[17-Dec-2023 09:55:00 Asia/Manila] PHP Notice:  Undefined variable: row in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/view_file.php on line 22
+[17-Dec-2023 09:55:00 Asia/Manila] PHP Notice:  Undefined variable: row in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/view_file.php on line 24
+[17-Dec-2023 09:55:00 Asia/Manila] PHP Notice:  Undefined variable: row in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/view_file.php on line 26
+[17-Dec-2023 09:55:00 Asia/Manila] PHP Notice:  Undefined variable: row in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/view_file.php on line 28
+[17-Dec-2023 09:55:00 Asia/Manila] PHP Notice:  Undefined variable: status in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/view_file.php on line 36
+[17-Dec-2023 13:47:07 Asia/Manila] PHP Recoverable fatal error:  Object of class mysqli_result could not be converted to string in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/manage_file.php on line 33
+[17-Dec-2023 13:51:17 Asia/Manila] PHP Recoverable fatal error:  Object of class mysqli_result could not be converted to string in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/manage_file.php on line 33
+[17-Dec-2023 15:51:15 Asia/Manila] PHP Notice:  Undefined variable: row in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/view_file.php on line 22
+[17-Dec-2023 15:51:15 Asia/Manila] PHP Notice:  Undefined variable: row in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/view_file.php on line 24
+[17-Dec-2023 15:51:15 Asia/Manila] PHP Notice:  Undefined variable: row in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/view_file.php on line 26
+[17-Dec-2023 15:51:15 Asia/Manila] PHP Notice:  Undefined variable: row in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/view_file.php on line 28
+[17-Dec-2023 15:51:15 Asia/Manila] PHP Notice:  Undefined variable: status in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/view_file.php on line 36
+[17-Dec-2023 15:51:19 Asia/Manila] PHP Notice:  Undefined variable: row in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/view_file.php on line 22
+[17-Dec-2023 15:51:19 Asia/Manila] PHP Notice:  Undefined variable: row in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/view_file.php on line 24
+[17-Dec-2023 15:51:19 Asia/Manila] PHP Notice:  Undefined variable: row in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/view_file.php on line 26
+[17-Dec-2023 15:51:19 Asia/Manila] PHP Notice:  Undefined variable: row in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/view_file.php on line 28
+[17-Dec-2023 15:51:19 Asia/Manila] PHP Notice:  Undefined variable: status in /home/jcwjhlvk/public_html/ofms.freelancergenics.com/admin/files/view_file.php on line 36
