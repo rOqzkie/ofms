@@ -1,0 +1,23 @@
+# =============================================================
+# Environment & Secrets  — NEVER commit these
+# =============================================================
+.env
+
+# PHP error logs
+error_log
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+
+# Uploaded user files (binary, not source)
+uploads/avatars/*
+uploads/banner/*
+# Keep the directories themselves
+!uploads/avatars/.gitkeep
+!uploads/banner/.gitkeep
